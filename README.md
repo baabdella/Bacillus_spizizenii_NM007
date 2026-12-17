@@ -1,0 +1,1 @@
+# Bacillus_spizizenii_NM007
