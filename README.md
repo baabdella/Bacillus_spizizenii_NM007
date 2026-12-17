@@ -43,10 +43,10 @@ In previous work, probiotic strain **NM007** substantially improved growth perfo
 
 | Metric / Feature | Result |
 | :--- | :--- |
-| **Assigned Species** | *Bacillus spizizenii* (Reference: *B. spizizenii* TU-B-10$^\text{T}$) |
+| **Assigned Species** | *Bacillus spizizenii* (Reference: *B. spizizenii* TU-B-10<sup>T</sup> |
 | **Genome Size** | 4.14 Mb |
 | **Number of Contigs** | 53 |
-| **Sequencing Coverage** | 87$\times$ |
+| **Sequencing Coverage** | 87x |
 | **Completeness / Contamination** | 100% / 0.19% |
 | **Average Nucleotide Identity (ANI)** | 99.32% |
 | **dDDH ($d_4$ / $d_6$ formulas)** | 95.3% / 96.7% |
@@ -57,26 +57,24 @@ In previous work, probiotic strain **NM007** substantially improved growth perfo
 ## 📂 Repository Structure
 
 ```text
-├── 01_genome_assembly_qc/      # Assembly metrics, coverage, completeness & contamination reports
-├── 02_phylogenomics/           # ANI, dDDH (d4 & d6), and phylogenomic tree outputs
+├── 01_genome_annotation/       # Bakta annotation of the genomes used in this study
+├── 02_phylogenomics/           # ANI and dDDH matrices (skani, GTDB, TYGS)
 ├── 03_antismash_bgcs/          # Raw antiSMASH output files and putative BGC region summaries
 ├── 04_cazyme_annotation/       # Carbohydrate-active enzyme (CAZyme) profiling tables
 ├── 05_amr_virulence/           # AMRFinderPlus and virulence factor screening results
 └── README.md                   # Repository documentation
 ```
 
-*(Note: Update folder names above if your repository uses a different directory structure.)*
-
 ---
 
 ## 🛠️ Core Analytical Workflow
 
 The raw outputs in this repository were generated using standard microbial genomics workflows:
-- **Genome Quality Assessment:** Evaluation of contig metrics, genome size (4.14 Mb), sequencing depth (87$\times$), completeness, and contamination.
-- **Taxonomic Assignment:** Whole-genome comparison against type strain *B. spizizenii* TU-B-10$^\text{T}$ using Average Nucleotide Identity (ANI) and digital DNA–DNA hybridization (dDDH).
+- **Genome Quality Assessment:** Evaluation of contig metrics, genome size (4.14 Mb), sequencing depth (87x), completeness, and contamination.
+- **Taxonomic Assignment:** Whole-genome comparison against type strain *B. spizizenii* TU-B-10<sup>T</sup> using Average Nucleotide Identity (ANI) and digital DNA–DNA hybridization (dDDH).
 - **Secondary Metabolite Mining:** Biosynthetic gene cluster identification and similarity scoring via **antiSMASH**.
 - **Functional Annotation:** Profiling of carbohydrate-active enzymes (CAZymes) to predict carbohydrate substrate utilization.
-- **Safety Screening:** Identification of antimicrobial resistance determinants (e.g., via **AMRFinderPlus**) and virulence-related features.
+- **Safety Screening:** Identification of antimicrobial resistance determinants (e.g., via **AMRFinderPlus** and **ABRicate**).
 
 ---
 
