@@ -1,0 +1,14 @@
+#cgcid	PULID	dbCAN-PUL substrate	bitscore	signature pairs	dbCAN-Sub substrate	dbCAN-Sub substrate score
+contig_15|CGC1	PUL0590	starch	2144	CAZyme-CAZyme;TC-TC;TC-TC;TC-TC	starch	3
+contig_8|CGC3					"peptidoglycan,chitin"	8
+contig_1|CGC9	PUL0466	arabinan	3089	CAZyme-CAZyme;TC-TC;TC-TC;TC-TC		
+contig_4|CGC3	PUL0279	fructan	1654.4	CAZyme-CAZyme;TC-TC;TC-TC;TC-TC;TC-TC		
+contig_15|CGC3	PUL0510	capsule polysaccharide synthesis	1152.7	CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme		
+contig_5|CGC2	PUL0082	melibiose	4148	TF-TF;STP-STP;TC-TC;TC-TC;CAZyme-CAZyme		
+contig_6|CGC2	PUL0249	pectin	11768	CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme;TC-TC;CAZyme-CAZyme;CAZyme-CAZyme;TF-TF;CAZyme-CAZyme;TC-TC;TC-TC;STP-STP;TC-TC	pectin	5
+contig_15|CGC4	PUL0323	galactan	5069	TC-TC;TC-TC;TC-TC;CAZyme-CAZyme;CAZyme-CAZyme	arabinogalactanprotein	2
+contig_20|CGC1	PUL0531	chitin	882.3	CAZyme-CAZyme;TC-TC;TC-TC		
+contig_17|CGC4	PUL0019	beta-glucan	2164	TC-TC;TC-TC;TC-TC;CAZyme-CAZyme		
+contig_15|CGC2	PUL0569	fructan	3354	STP-STP;TC-TC;CAZyme-CAZyme;CAZyme-CAZyme	fructan	2
+contig_17|CGC2	PUL0372	beta-glucoside	1374	TC-TC;CAZyme-CAZyme		
+contig_5|CGC3	PUL0058	glycogen	5313	CAZyme-CAZyme;CAZyme-CAZyme;CAZyme-CAZyme		
