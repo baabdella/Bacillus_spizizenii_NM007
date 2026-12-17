@@ -1,0 +1,6 @@
+Protein id	Element symbol	Element name	Scope	Type	Subtype	Class	Subclass	Method	Target length	Reference sequence length	% Coverage of reference	% Identity to reference	Alignment length	Closest reference accession	Closest reference name	HMM accession	HMM description
+FIPEOE_01435	bla	class A beta-lactamase	core	AMR	AMR	BETA-LACTAM	BETA-LACTAM	HMM	304	306	100.00	67.97	306	WP_063842248.1	class A beta-lactamase	NF012167.0	class A beta-lactamase
+FIPEOE_02537	mphK	macrolide 2'-phosphotransferase MphK	core	AMR	AMR	MACROLIDE	TELITHROMYCIN/TYLOSIN	BLASTP	306	306	100.00	85.29	306	WP_003246254.1	macrolide 2'-phosphotransferase MphK	NA	NA
+FIPEOE_03417	vmlR	ABC-F type ribosomal protection protein VmlR	core	AMR	AMR	LINCOSAMIDE/PLEUROMUTILIN/STREPTOGRAMIN	LINCOMYCIN/TIAMULIN/VIRGINIAMYCIN M	BLASTP	542	547	98.90	92.79	541	WP_003234144.1	ABC-F type ribosomal protection protein VmlR	NA	NA
+FIPEOE_03506	blaOXA	class D beta-lactamase	core	AMR	AMR	BETA-LACTAM	BETA-LACTAM	HMM	267	268	99.63	62.59	270	WP_003328240.1	class D beta-lactamase	NF012161.0	class D beta-lactamase
+FIPEOE_04125	fosM	FosM family fosfomycin resistance protein	core	AMR	AMR	FOSFOMYCIN	FOSFOMYCIN	HMM	140	140	100.00	75.71	140	WP_102272729.1	FosM family fosfomycin resistance protein	NF038306.1	FosM family fosfomycin resistance protein
