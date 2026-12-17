@@ -43,7 +43,7 @@ In previous work, probiotic strain **NM007** substantially improved growth perfo
 
 | Metric / Feature | Result |
 | :--- | :--- |
-| **Assigned Species** | *Bacillus spizizenii* (Reference: *B. spizizenii* TU-B-10<sup>T</sup> |
+| **Assigned Species** | *Bacillus spizizenii* (Reference: *B. spizizenii* TU-B-10<sup>T</sup>) |
 | **Genome Size** | 4.14 Mb |
 | **Number of Contigs** | 53 |
 | **Sequencing Coverage** | 87x |
