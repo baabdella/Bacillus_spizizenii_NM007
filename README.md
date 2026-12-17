@@ -2,7 +2,7 @@
 
 [![Bioinformatics](https://img.shields.io/badge/Focus-Comparative%20Genomics-blue.svg)]()
 [![Organism](https://img.shields.io/badge/Organism-Bacillus%20spizizenii%20NM007-green.svg)]()
-[![Status](https://img.shields.io/badge/Analysis-Raw%20Outputs%20%26%20Scripts-orange.svg)]()
+
 
 This repository hosts the raw bioinformatic outputs, analytical summaries, and supplementary data associated with the whole-genome sequencing (WGS) and comparative genomic analysis of the potential aquaculture probiotic strain **NM007** (*Bacillus spizizenii*, formerly classified as *Bacillus rugosus* via 16S rRNA sequencing).
 
