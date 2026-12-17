@@ -13,7 +13,7 @@ This repository hosts the raw bioinformatic outputs, analytical summaries, and s
 **Title:** Taxonomic Reclassification, Comparative Genomics, and Biosynthetic Gene Clusters Profiling of a Potential Probiotic *Bacillus spizizenii*
 
 **Authors:**  
-Nermeen M. Shokrak<sup>1</sup>,^*, Radi A. Mohamed<sup>1</sup>, Ehab R. El-Helow<sup>2</sup>, Bahaa Abdella<sup>1,3</sup>
+Nermeen M. Shokrak<sup>1</sup>, Radi A. Mohamed<sup>1</sup>, Ehab R. El-Helow<sup>2</sup>, Bahaa Abdella<sup>1,3</sup>
 
 **Affiliations:**
 1. Aquaculture Department, Faculty of Aquatic and Fisheries Sciences, Kafrelsheikh University, 33516 Kafrelsheikh, Egypt
